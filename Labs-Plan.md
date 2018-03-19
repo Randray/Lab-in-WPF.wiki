@@ -1,6 +1,6 @@
 # Plan for the Lab
 
-## table of contents
+## Table of contents
 1. Data about the makers
 2. For who is this program made for
 3. Workingenviroment and the teknoligia
