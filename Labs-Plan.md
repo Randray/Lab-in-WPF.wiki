@@ -9,16 +9,16 @@
 6. Division of work
 7. Division of working hours
 
-##Information about the maker
+## Information about the maker
 
-##For who is this program made for
+## For who is this program made for
 
-##Working enviroment and teknoligia
+## Working enviroment and teknoligia
 
-##List of progams propeties
+## List of progams propeties
 
-##Concecept model
+## Concecept model
 
-##Division of work
+## Division of work
 
-##Division of working hours
+## Division of working hours
